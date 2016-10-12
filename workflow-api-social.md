@@ -2,7 +2,7 @@
 
 This diagram illustrates the internal API workflow of the authentication method for users already authenticated through a social network:
 
-![Authentication](../diagrams/api-social.png)
+![Authentication](diagrams/api-social.png)
 
 [1] the API call to authenticate user by password:
 

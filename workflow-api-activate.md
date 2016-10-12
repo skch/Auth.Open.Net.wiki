@@ -2,7 +2,7 @@
 
 This diagram illustrates the internal API workflow of the user email validation method:
 
-![Token to user](../diagrams/api-activate.png)
+![Token to user](diagrams/api-activate.png)
 
 The API call to register user:
 

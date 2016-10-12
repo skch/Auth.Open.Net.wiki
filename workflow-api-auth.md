@@ -2,7 +2,7 @@
 
 This diagram illustrates the internal API workflow of the custom authentication method:
 
-![Authentication](../diagrams/api-auth.png)
+![Authentication](diagrams/api-auth.png)
 
 This is the API call to authenticate user by login and password:
 

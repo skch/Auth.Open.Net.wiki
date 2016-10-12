@@ -2,7 +2,7 @@
 
 This diagram illustrates the internal API workflow of the registration method:
 
-![Authentication](../diagrams/api-register.png)
+![Authentication](diagrams/api-register.png)
 
 The API call to register user:
 

@@ -2,7 +2,7 @@
 
 This diagram illustrates end-to-end login workflow for authentication using the Auth.Open.Net login screen:
 
-![Authentication](../diagrams/uc-login.png)
+![Authentication](diagrams/uc-login.png)
 
 The workflow consists of the following steps:
 
@@ -20,7 +20,7 @@ http://server.com/api/auth?response_type=code&
 ```
 
 User will see the login screen:
-![Login](../images/login-screen.png)
+![Login](images/login-screen.png)
 
 After successful verification of users credentials the server redirects user back to the specified `REDIRECT_URI`
 

@@ -2,7 +2,7 @@
 
 This diagram illustrates the internal API workflow of the get user ID method:
 
-![Token to user](../diagrams/api-user.png)
+![Token to user](diagrams/api-user.png)
 
 
 ```

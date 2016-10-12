@@ -2,14 +2,14 @@
 
 ## Authentication Use Cases
 
-* Using [common login](workflow/uc_login.md) screen
-* [Custom user](workflow/uc_custom.md) authentication
-* [Social networks](workflow/uc_social.md) authentication
-* [Web services](workflow/uc_services.md) authentication
+* Using [common login](workflow-uc-login.md) screen
+* [Custom user](workflow-uc-custom.md) authentication
+* [Social networks](workflow-uc-social.md) authentication
+* [Web services](workflow-uc-services.md) authentication
 
 ## User Management Use Cases
 
-* [Register](workflow/uc_register.md) new user
+* [Register](workflow-uc-register) new user
 * [Reset password](workflow-uc-reset)
 
 ## Client Management Use Cases (future)
