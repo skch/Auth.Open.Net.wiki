@@ -2,7 +2,7 @@
 
 This diagram illustrates the end-to-end workflow of resetting password using custom login screen:
 
-![Authentication](../diagrams/uc-reset.png)
+![Authentication](diagrams/uc-reset.png)
 
 The workflow:
 
