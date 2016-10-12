@@ -10,7 +10,7 @@
 ## User Management Use Cases
 
 * [Register](workflow/uc_register.md) new user
-* [Reset password](workflow/uc_reset.md)
+* [Reset password](workflow-uc-reset.md)
 
 ## Client Management Use Cases (future)
 
