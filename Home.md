@@ -3,7 +3,7 @@
 ## Authentication Use Cases
 
 * Using [common login](workflow-uc-login) screen
-* [Custom user](workflow-uc-custom.md) authentication
+* [Custom user](workflow-uc-custom) authentication
 * [Social networks](workflow-uc-social) authentication
 * [Web services](workflow-uc-services) authentication
 
