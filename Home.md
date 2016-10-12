@@ -10,7 +10,7 @@
 ## User Management Use Cases
 
 * [Register](workflow/uc_register.md) new user
-* [Reset password](workflow/uc_reset.md)
+* [Reset password](workflow/uc_reset)
 
 ## Client Management Use Cases (future)
 
@@ -22,4 +22,4 @@
 
 An ASP.NET Web API
 
-* The API library supports the following [use cases](workflow.md)
+TBD
